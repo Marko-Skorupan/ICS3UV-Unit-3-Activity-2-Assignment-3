@@ -1,8 +1,8 @@
 /**
  * @author Marko Skorupan
  * @version 1.0.0
- * @date 2025-11-19
- * @fileoverview "Program to round several numbers to specific decimal places and display them inside fields of a given size."
+ * @date 2025-11-20
+ * @fileoverview "Verify correct calculation of change breakdown using Toonies, dollars, quarters, dimes, nickels, cents."
  */
 
 //INPUT

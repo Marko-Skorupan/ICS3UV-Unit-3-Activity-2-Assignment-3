@@ -2,7 +2,7 @@
  * @author Marko Skorupan
  * @version 1.0.0
  *@date 2025-11-20
- * @fileoverview "Convert user entered cents into dollars plus remaining cents."
+ * @fileoverview "Verify correct calculation of change breakdown using Toonies, dollars, quarters, dimes, nickels, cents."
  */ 
 
 package main
@@ -11,6 +11,7 @@ import "fmt"
 
 func main() {
 	var cents int
+	fmt.Print("Enter total cents: ")
 	fmt.Scan(&cents)
 
 toonies := cents / 200
